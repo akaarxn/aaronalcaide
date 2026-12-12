@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /escribir
 Disallow: /planes
+Disallow: /tablet
 
 Sitemap: https://aaronalcaide.me/sitemap.xml
